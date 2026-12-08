@@ -1,4 +1,8 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ChatYamini
+
+This public repository contains an early Next.js assistant prototype, previously named **AI Life Assistant**. It is not the source of the current hosted service.
+
+[Open the live ChatYamini app](https://chatyamini.com/chat) · [Yama AI LTD](https://yamaahmadi.com/)
 
 ## Getting Started
 
